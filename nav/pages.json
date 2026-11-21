@@ -59,6 +59,10 @@
         "path": "/accounting-virtual-assistant"
       },
       {
+        "title": "Bookkeeping & Payroll",
+        "path": "/bookkeeping-virtual-assistant"
+      },
+      {
         "title": "Home Services & the Trades",
         "path": "/home-services-virtual-assistant"
       },
