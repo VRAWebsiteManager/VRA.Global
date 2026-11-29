@@ -8,8 +8,9 @@
 > no hidden fees, subject to applicable agreement terms. Full-time works out to $18,000 a year; for
 > comparison the Bureau of Labor Statistics puts May 2025 median pay for secretaries and administrative
 > assistants at $48,310 and for executive secretaries and executive administrative assistants at $76,590,
-> with benefits at 30% of total compensation, about $69,000 and $109,000 a seat. Check-ins at 14, 30, 60 and 90 days, with
-> VA replacement at no extra cost. Founded in 2022 by Michael Bossart, who has worked a real estate transaction
+> with benefits at 30% of total compensation, about $69,000 and $109,000 a seat. Check-ins at 14, 30, 60 and 90 days, held with the client alone so they can speak freely, with
+> VA replacement at no extra cost. Assistants sign confidentiality agreements and VRA will sign a client's
+> NDA on request; VRA carries a $1 million errors and omissions policy. Founded in 2022 by Michael Bossart, who has worked a real estate transaction
 > from three sides: residential sales as an agent; close to a decade in title insurance, from sales
 > representative at Fidelity National Title in Las Vegas to president of its San Antonio division;
 > and brokerage leadership as broker/owner of Keller Williams Memorial in Houston since 2008.
@@ -117,6 +118,8 @@
 - [Luxury real estate](https://vra.global/luxury-real-estate-virtual-assistant): listing marketing, media and showing coordination and the transaction timeline for agents at the top of the price band, where the client is paying for the agent's attention and the back office is what competes for it. Same flat rate as every other practice.
 - [Digital marketing](https://vra.global/digital-marketing-virtual-assistant)
 - [Accounting and tax practices](https://vra.global/accounting-virtual-assistant): client document collection, scheduling, deadline tracking, invoicing and past-due invoice follow-up for accounting and tax firms.
+- [Bookkeeping and payroll](https://vra.global/bookkeeping-virtual-assistant): bank and card feeds categorized, accounts reconciled to the statement, invoices raised and receivables followed up, and payroll prepared for the owner's approval. Assistants on the bench hold Intuit's QuickBooks Certified ProAdvisor certification and Deel's International Payroll Fundamentals certification.
+- [Software adoption](https://vra.global/software-adoption-virtual-assistant): getting the platform a business already pays for set up to its process, entered into daily and used by the team. VRA sells no software and takes no platform commission, so the advice is not steering the client toward a product.
 - [Cities and municipal government](https://vra.global/municipal-virtual-assistant): economic development support, grant research and administration, communications and records for small city offices.
 
 ## Ownership transitions
@@ -135,6 +138,8 @@
 - [Real estate edition](https://vra.global/delegation-guide-real-estate)
 - [KW market center edition](https://vra.global/delegation-guide-market-center)
 - [Mortgage and lending edition](https://vra.global/delegation-guide-mortgage)
+- [What a real estate agent should hire first](https://vra.global/first-hire-real-estate-agent): why an agent's first hire is administrative rather than sales, the six back-office roles one assistant can cover, and what hiring directly costs in time before anyone is productive.
+- [What to hand off to an assistant first](https://vra.global/needs-assessment): what people in each role hand off first, what actually happens in the first weeks after an assistant starts, and the questions prospects ask in their own words. The client does not produce the list; the first conversation does.
 
 ## Company
 - [Home](https://vra.global/)
