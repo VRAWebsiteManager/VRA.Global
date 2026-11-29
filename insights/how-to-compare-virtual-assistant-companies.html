@@ -157,6 +157,22 @@
   ]
 }
 </script>
+<style>
+.cmp{width:100%;border-collapse:collapse;margin:0 auto 26px;font-size:15px;background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+  .cmp caption{caption-side:top;text-align:left;font-weight:800;color:var(--dark-blue);padding:0 0 12px;font-size:16px;}
+  .cmp th,.cmp td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top;}
+  .cmp thead th{background:var(--light-blue);color:var(--darker-blue);font-weight:800;font-size:13.5px;letter-spacing:.3px;text-transform:uppercase;}
+  .cmp tbody th{font-weight:700;color:var(--dark-blue);width:26%;}
+  .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none;}
+  .cmp tbody tr:nth-child(even){background:#fbfdff;}
+  .cmp td strong{color:var(--darker-blue);}
+  @media(max-width:700px){.cmp,.cmp thead,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto;}
+    .cmp thead{display:none;}
+    .cmp tbody tr{border-bottom:2px solid var(--border);padding:6px 0;}
+    .cmp tbody th{width:auto;padding-bottom:4px;}
+    .cmp tbody td{padding-top:0;padding-bottom:10px;}
+    .cmp tbody td:before{content:attr(data-label) ": ";font-weight:700;color:var(--dark-blue);}}
+</style>
 </head>
 <body>
 
@@ -380,14 +396,14 @@
           <tr><th scope="col">Criterion</th><th scope="col">Freelancer marketplace</th><th scope="col">Traditional VA agency</th><th scope="col">In-house hire</th><th scope="col">Trained monthly placement (VRA)</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Who you work with</strong></td><td>You browse profiles and hire direct.</td><td>Varies: a named person or a shared pool of hours.</td><td>An employee you recruit.</td><td>A named assistant you interview and choose. Full-time works for your business and no one else. Part-time is a named assistant with reserved hours, and may hold one other part-time placement.</td></tr>
-          <tr><td><strong>Screening</strong></td><td>You screen.</td><td>Some screening; depth varies by firm.</td><td>You recruit, interview and check references.</td><td>Screening plus a DISC Assessment and a Keller Personality Assessment. Only 0.89% of our latest applicant cohort passed. 1,800 applications produced 16 graduating assistants.</td></tr>
-          <tr><td><strong>Training</strong></td><td>You train after hiring.</td><td>May happen after placement, on hours you are paying for.</td><td>You train, and you carry that cost again if someone leaves.</td><td>Mandatory 4-week, instructor-led training program, completed before placement.</td></tr>
-          <tr><td><strong>Time to proficiency</strong></td><td>Screening, a trial and training sit on your calendar before the work is off your plate.</td><td>A shorter search; training may still be ahead of you.</td><td>Recruiting, then training, before the seat is productive.</td><td>Can start within 24 hours of selection. We commit to 90% proficiency in your systems within 5 business days of starting with you.</td></tr>
-          <tr><td><strong>Pricing model</strong></td><td>Hourly or per task; a platform fee may be added to each payment.</td><td>Hour blocks or tiers; hours beyond the block may cost extra.</td><td>Salary, plus payroll taxes, benefits, equipment and paid time off.</td><td>Flat monthly rate: $1,500 full-time (40 hours/week) or $800 part-time (20 hours/week). No setup, onboarding or overage fees. The rate does not change by industry.</td></tr>
-          <tr><td><strong>Continuity and replacement</strong></td><td>You start the search again if the person leaves or the fit is wrong.</td><td>Replacement terms vary; a trial window may close.</td><td>You recruit and train again.</td><td>Swap in a different assistant at any point, at no extra cost. The replacement has completed the same four-week program.</td></tr>
-          <tr><td><strong>Who supervises</strong></td><td>You.</td><td>A provider may sell a manager; ask who directs the work day to day.</td><td>You.</td><td>You do. A VRA assistant administers the back office under your direction; they do not run the business and they do not supervise your people.</td></tr>
-          <tr><td><strong>Workplace culture and fit</strong></td><td>You assess fit yourself from profiles and a trial.</td><td>Varies by firm.</td><td>You assess in interviews.</td><td>Matching includes a DISC Assessment and a Keller Personality Assessment for workplace culture and working-style fit, and you choose after a Zoom interview.</td></tr>
+          <tr><th scope="row">Who you work with</th><td data-label="Freelancer marketplace">You browse profiles and hire direct.</td><td data-label="Traditional VA agency">Varies: a named person or a shared pool of hours.</td><td data-label="In-house hire">An employee you recruit.</td><td data-label="Trained monthly placement (VRA)">A named assistant you interview and choose. Full-time works for your business and no one else. Part-time is a named assistant with reserved hours, and may hold one other part-time placement.</td></tr>
+          <tr><th scope="row">Screening</th><td data-label="Freelancer marketplace">You screen.</td><td data-label="Traditional VA agency">Some screening; depth varies by firm.</td><td data-label="In-house hire">You recruit, interview and check references.</td><td data-label="Trained monthly placement (VRA)">Screening plus a DISC Assessment and a Keller Personality Assessment. Only 0.89% of our latest applicant cohort passed. 1,800 applications produced 16 graduating assistants.</td></tr>
+          <tr><th scope="row">Training</th><td data-label="Freelancer marketplace">You train after hiring.</td><td data-label="Traditional VA agency">May happen after placement, on hours you are paying for.</td><td data-label="In-house hire">You train, and you carry that cost again if someone leaves.</td><td data-label="Trained monthly placement (VRA)">Mandatory 4-week, instructor-led training program, completed before placement.</td></tr>
+          <tr><th scope="row">Time to proficiency</th><td data-label="Freelancer marketplace">Screening, a trial and training sit on your calendar before the work is off your plate.</td><td data-label="Traditional VA agency">A shorter search; training may still be ahead of you.</td><td data-label="In-house hire">Recruiting, then training, before the seat is productive.</td><td data-label="Trained monthly placement (VRA)">Can start within 24 hours of selection. We commit to 90% proficiency in your systems within 5 business days of starting with you.</td></tr>
+          <tr><th scope="row">Pricing model</th><td data-label="Freelancer marketplace">Hourly or per task; a platform fee may be added to each payment.</td><td data-label="Traditional VA agency">Hour blocks or tiers; hours beyond the block may cost extra.</td><td data-label="In-house hire">Salary, plus payroll taxes, benefits, equipment and paid time off.</td><td data-label="Trained monthly placement (VRA)">Flat monthly rate: $1,500 full-time (40 hours/week) or $800 part-time (20 hours/week). No setup, onboarding or overage fees. The rate does not change by industry.</td></tr>
+          <tr><th scope="row">Continuity and replacement</th><td data-label="Freelancer marketplace">You start the search again if the person leaves or the fit is wrong.</td><td data-label="Traditional VA agency">Replacement terms vary; a trial window may close.</td><td data-label="In-house hire">You recruit and train again.</td><td data-label="Trained monthly placement (VRA)">Swap in a different assistant at any point, at no extra cost. The replacement has completed the same four-week program.</td></tr>
+          <tr><th scope="row">Who supervises</th><td data-label="Freelancer marketplace">You.</td><td data-label="Traditional VA agency">A provider may sell a manager; ask who directs the work day to day.</td><td data-label="In-house hire">You.</td><td data-label="Trained monthly placement (VRA)">You do. A VRA assistant administers the back office under your direction; they do not run the business and they do not supervise your people.</td></tr>
+          <tr><th scope="row">Workplace culture and fit</th><td data-label="Freelancer marketplace">You assess fit yourself from profiles and a trial.</td><td data-label="Traditional VA agency">Varies by firm.</td><td data-label="In-house hire">You assess in interviews.</td><td data-label="Trained monthly placement (VRA)">Matching includes a DISC Assessment and a Keller Personality Assessment for workplace culture and working-style fit, and you choose after a Zoom interview.</td></tr>
         </tbody>
       </table>
 
@@ -419,7 +435,7 @@
 
       <h2>Where VRA Sits in the Comparison</h2>
 
-      <p>VRA is the trained monthly placement column: a named assistant, training completed before placement, flat monthly pricing, a free swap, and you remain the supervisor. <a href="/how-it-works">How it works</a> sets out the two-call process, <a href="/pricing">pricing</a> has the plans, and <a href="/how-to-hire-a-virtual-assistant">how to hire a virtual assistant</a> has six questions worth asking any VA company, including us.</p>
+      <p>VRA is the trained monthly placement column: a named assistant, training completed before placement, flat monthly pricing, a free swap, and you remain the supervisor. <a href="/how-it-works">How it works</a> sets out the two-call process, <a href="/pricing">pricing</a> has the plans, and <a href="/how-to-hire-a-virtual-assistant">how to hire a virtual assistant</a> has six questions worth asking any VA company, including us. If the open question is what you would actually hand over, <a href="/needs-assessment">what to hand off first</a> sets out where people in each role begin.</p>
 
       <p>If you already know the work you want covered, real estate virtual assistant companies are compared on the same criteria as everyone else &mdash; see <a href="/real-estate-virtual-assistant">real estate assistants</a> or <a href="/small-business-virtual-assistant">small business assistants</a> for what the work looks like in each.</p>
 
