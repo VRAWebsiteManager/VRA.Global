@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://vra.global/sitemap.xml
+
+# Plain-text summary of this site for AI assistants:
+# https://vra.global/llms.txt
