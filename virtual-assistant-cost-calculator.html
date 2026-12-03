@@ -455,12 +455,10 @@ html{scroll-padding-top:148px;}
   <div class="wrap">
     <div class="calc">
       <div class="calc-panel">
-        <label for="calcHours">Hours a week you need covered</label>
+        <label for="calcHours">Reserved hours a week</label>
         <select id="calcHours">
-          <option value="10">10 hours a week</option>
-          <option value="20">20 hours a week</option>
-          <option value="30">30 hours a week</option>
-          <option value="40" selected>40 hours a week</option>
+          <option value="40" selected>40 hours a week (full-time)</option>
+          <option value="20">20 hours a week (part-time)</option>
         </select>
         <label for="calcSalary">Annual salary for the same role locally</label>
         <input id="calcSalary" type="number" value="48310" min="0" max="500000" step="500" inputmode="numeric">
@@ -532,8 +530,8 @@ html{scroll-padding-top:148px;}
     </div>
     <div style="max-width:760px;margin:0 auto;">
       <p>Two quotes at the same monthly figure can cost very different amounts, because the work of getting someone productive sits outside the rate. Writing the job post, screening the applicants, training the person you pick and starting again if the fit is wrong all take your hours, and they land in a different place depending on how you buy. <a href="/insights/who-pays-to-train-your-virtual-assistant">Who pays to train your virtual assistant</a> works through where that cost lands in each model.</p>
-      <p style="margin-top:16px;">The monthly figure here also leaves out equipment and software seats. For a wider comparison of the four ways you can buy assistant help, and the questions worth asking before you compare two quotes, see <a href="/insights/virtual-assistant-cost">what a virtual assistant costs</a>. For VRA&rsquo;s two plans in full, with what each one includes, see <a href="/pricing">virtual assistant pricing</a>.</p>
-      <p style="margin-top:16px;">Both VRA plans carry a three-month minimum, with check-ins at 14, 30, 60 and 90 days and a swap to a different assistant at any point at no extra cost.</p>
+      <p style="margin-top:16px;">For a wider comparison of the four ways you can buy assistant help, and the questions worth asking before you compare two quotes, see <a href="/insights/virtual-assistant-cost">what a virtual assistant costs</a>. For VRA&rsquo;s two plans in full, with what each one includes, see <a href="/pricing">virtual assistant pricing</a>.</p>
+      <p style="margin-top:16px;">Both VRA plans carry a three-month minimum, with check-ins at 14, 30, 60 and 90 days and, if the match is not right, a swap to a different assistant at any point at no extra cost.</p>
     </div>
   </div>
 </section>
@@ -665,7 +663,6 @@ html{scroll-padding-top:148px;}
     var partTime = hours <= 20;
     var vraMonth = partTime ? 800 : 1500;
     var vraYear  = vraMonth * 12;
-    var reserved = partTime ? 20 : 40;
 
     var payYear  = (salary / 0.70) * (hours / 40);
     var payMonth = payYear / 12;
@@ -687,7 +684,6 @@ html{scroll-padding-top:148px;}
 
     var sum = "At " + hours + " hours a week, a VRA assistant is " + money(vraMonth) +
       " a month, or " + money(vraYear) + " a year";
-    if (reserved !== hours) sum += ", and that plan reserves " + reserved + " hours a week";
     sum += ". A payroll hire at " + hours + " hours a week costs about " + money(payYear) +
       " a year once benefits are counted. Both figures are before the time you spend hiring and training.";
     document.getElementById("calcSummary").textContent = sum;
