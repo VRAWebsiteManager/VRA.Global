@@ -113,7 +113,7 @@
       "name": "What does a restaurant virtual assistant do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reservations and confirmations in OpenTable, Resy or Tock; vendor coordination and purchase orders; menu and price updates in your point of sale and on the delivery apps; review replies across Google, Yelp and the delivery platforms; invoice entry and vendor list upkeep in QuickBooks; and draft staff schedules in 7shifts for your approval. Your assistant works inside the accounts you already have."
+        "text": "Reservations and confirmations in OpenTable, Resy or Tock; vendor coordination and purchase orders; menu and price updates in your point of sale and on the delivery apps; review replies across Google, Yelp, TripAdvisor and the delivery platforms; invoice entry and vendor list upkeep in QuickBooks; and draft staff schedules in 7shifts for your approval. Your assistant works inside the accounts you already have. The floor, the line, the recipes and the decisions stay with you and your team: pricing, staffing, vendors, comps and refunds."
       }
     },
     {
@@ -129,7 +129,7 @@
       "name": "Our busiest hours are nights and weekends. Does that work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your assistant’s hours are set by you, evenings or overnight if you need them, at the same flat rate with no after-hours upcharge. Weekend coverage can be requested; tell us the days you need and we will tell you what we can fill. What an assistant covers is everything around service — reservations and confirmations, phone and message coverage, ordering, menu updates, invoices and review responses."
+        "text": "Your assistant’s hours are set by you, evenings or overnight if you need them, at the same flat rate with no after-hours upcharge. Weekend coverage can be requested; tell us the days you need and we will tell you what we can fill. Some of the work happens live on the hours you choose: calls forward to your assistant, and reservations are taken and confirmed. The rest happens behind the scenes: vendor follow-up, ordering, invoices, menu updates across the delivery apps and review responses."
       }
     },
     {
@@ -145,7 +145,15 @@
       "name": "Can a single-location restaurant afford this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Part-time is $800 a month for 20 hours a week, full-time $1,500 for 40, flat either way with no after-hours upcharge. Reservations, vendor follow-up, menu and delivery-app updates and review responses do not need forty hours at a single site, so you are not buying a full-time salary to get the phone covered. If you are weighing it against a payroll hire, we set the two side by side."
+        "text": "Yes. Full-time is $1,500 a month for 40 hours a week and part-time is $800 for 20, flat either way with no after-hours upcharge. Reservations, vendor follow-up, menu and delivery-app updates and review responses do not need forty hours at a single site, so you are not buying a full-time salary to get the phone covered. If you are weighing it against a payroll hire, we set the two side by side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should a restaurant start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the group of tasks that takes the biggest share of your hours or costs you real money when it slips: the vendor desk, the delivery-app menus, the reservation book or the reviews. Hand that over, and add the next group once it comes back right. If you would rather start narrow, give your assistant one system and widen it once you have seen the work. Full-time is $1,500 a month for 40 hours a week; part-time is $800 for 20."
       }
     },
     {
@@ -198,6 +206,14 @@
     },
     {
       "@type": "Question",
+      "name": "How quickly can an assistant start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Matching starts with the free two-minute Needs Assessment. Once you select your assistant, they can start within 24 hours of selection. We commit to 90% proficiency in your systems within 5 business days of starting with you."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "What access does an assistant need to our systems?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -209,7 +225,7 @@
       "name": "We already use an answering service or AI phone tool. How is an assistant different?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An answering service or AI phone tool picks up the phone. An assistant carries the task to the end — books the table, updates the menu that caused the question, chases the vendor who missed the delivery and replies to the review that came out of it. The same named person does it each day, so they learn your room, your regulars and your standards. And the hours are yours to set, evenings included, so the coverage sits where your service actually is. We walk through where a person beats a phone tool, and where it does not."
+        "text": "An answering service or AI phone tool picks up the phone. An assistant carries the task to the end — books the table, updates the menu that caused the question, chases the vendor who missed the delivery and replies to the review that came out of it. The same named person does it each day, so they learn your room, your regulars and your standards. And the hours are yours to set, evenings included, so the coverage sits where your service actually is. If you already use an automated tool, an assistant can work alongside it and pick up what it can’t handle. We walk through where a person beats a phone tool, and where it does not."
       }
     },
     {
@@ -395,6 +411,20 @@ html{scroll-padding-top:148px;}
 .video-embed{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px rgba(1,1,16,.14);background:#000;}
 .video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
 .video-watch-link{margin:12px 0 0;text-align:center;font-size:14.5px;}
+  .cmp{width:100%;border-collapse:collapse;margin:0 auto;font-size:15px;background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+  .cmp caption{caption-side:top;text-align:left;font-weight:800;color:var(--dark-blue);padding:0 0 12px;font-size:16px;}
+  .cmp th,.cmp td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top;}
+  .cmp thead th{background:var(--light-blue);color:var(--darker-blue);font-weight:800;font-size:13.5px;letter-spacing:.3px;text-transform:uppercase;}
+  .cmp tbody th{font-weight:700;color:var(--dark-blue);width:34%;}
+  .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none;}
+  .cmp tbody tr:nth-child(even){background:#fbfdff;}
+  .cmp td strong{color:var(--darker-blue);}
+  @media(max-width:700px){.cmp,.cmp thead,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;width:auto;}
+    .cmp thead{display:none;}
+    .cmp tbody tr{border-bottom:2px solid var(--border);padding:6px 0;}
+    .cmp tbody th{width:auto;padding-bottom:4px;}
+    .cmp tbody td{padding-top:0;padding-bottom:10px;}
+    .cmp tbody td:before{content:attr(data-label) ": ";font-weight:700;color:var(--dark-blue);}}
 </style>
 </head>
 <body>
@@ -588,7 +618,7 @@ html{scroll-padding-top:148px;}
     <h1>The Restaurant Virtual Assistant Built for Owners and Operators</h1>
     
     <p class="lead-problem">You opened the place to run a kitchen and a room, not to sit on hold with vendors. Getting that time back doesn’t have to mean another salary.</p>
-    <p>A VRA assistant trained for restaurant operations handles the back office, so owners and chefs stay on the floor and in the kitchen.</p>
+    <p>A VRA assistant trained for restaurants administers the back office around your service &mdash; vendor follow-up, invoices, delivery-app menus, reviews, reservations and event inquiries &mdash; so you stay on the floor and in the kitchen.</p>
     <div class="hero-ctas">
       <a href="/consult?utm_source=vra-site&amp;utm_medium=cta&amp;utm_campaign=consult&amp;utm_content=restaurant-virtual-assistant" target="_blank" rel="noopener" class="btn btn-primary">Book a Free Strategy Session</a>
     </div>
@@ -606,11 +636,69 @@ html{scroll-padding-top:148px;}
   <div class="wrap">
     <div class="section-head" style="max-width:840px;margin-bottom:0;">
       <h2>The Restaurant Back Office Never Stops</h2>
-      <p>Running a restaurant means the to-do list never ends — vendor orders, invoices, menu changes, online listings and reservations. A VRA virtual assistant trained for restaurant operations handles the back office admin so owners and chefs can stay focused on the floor and the kitchen.</p>
+      <p>The admin in a restaurant doesn&rsquo;t arrive in one block. It arrives in pieces: a vendor text between lunch and dinner, a menu change that has to go out to three delivery apps, a review that needs a reply, a large-party request sitting in the inbox, an invoice that doesn&rsquo;t match the delivery. A VRA virtual assistant trained for restaurants administers those pieces so you can stay focused on the floor and the kitchen.</p>
     </div>
   </div>
 </section>
 
+
+<!-- WHAT LANDS ON YOUR DESK -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">A Day in the Room</div>
+      <h2>What Lands on Your Desk, and What Happens Next</h2>
+    </div>
+    <table class="cmp">
+      <thead>
+        <tr><th scope="col">When this lands on you</th><th scope="col">Your assistant</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">A delivery shows up late or short</th>
+          <td data-label="Your assistant">Chases the vendor and follows up on the order.</td>
+        </tr>
+        <tr>
+          <th scope="row">A dish or a price changes</th>
+          <td data-label="Your assistant">Updates your point of sale and the DoorDash, Uber Eats and Grubhub menus, and pulls 86&rsquo;d items from the delivery apps and your online ordering.</td>
+        </tr>
+        <tr>
+          <th scope="row">An invoice doesn&rsquo;t match the delivery</th>
+          <td data-label="Your assistant">Matches it to the purchase order and the delivery receipt and enters it in QuickBooks. Vendor payments are prepared or processed with your approval.</td>
+        </tr>
+        <tr>
+          <th scope="row">Tomorrow&rsquo;s book needs confirming</th>
+          <td data-label="Your assistant">Confirms the next day&rsquo;s covers, works the waitlist and follows up on no-shows in OpenTable, Resy or Tock.</td>
+        </tr>
+        <tr>
+          <th scope="row">The phone rings mid-service</th>
+          <td data-label="Your assistant">Calls forward to your assistant on the hours you choose, so the line stops pulling someone off the floor.</td>
+        </tr>
+        <tr>
+          <th scope="row">A large-party or private-event inquiry arrives</th>
+          <td data-label="Your assistant">Gathers the date, headcount and menu requests and brings them to you. You set the pricing. Once you approve, the quote, the deposit request and the contract go out.</td>
+        </tr>
+        <tr>
+          <th scope="row">A review comes in</th>
+          <td data-label="Your assistant">Replies in your voice across Google, Yelp, TripAdvisor and the delivery apps.</td>
+        </tr>
+        <tr>
+          <th scope="row">A delivery-app order goes wrong</th>
+          <td data-label="Your assistant">Files the dispute in the delivery-app dashboard and tracks it until it closes. Decisions about comps and refunds stay with you.</td>
+        </tr>
+        <tr>
+          <th scope="row">The week&rsquo;s schedule is due</th>
+          <td data-label="Your assistant">Builds a draft in 7shifts from your template and your managers&rsquo; availability, for your approval.</td>
+        </tr>
+        <tr>
+          <th scope="row">The month closes</th>
+          <td data-label="Your assistant">Reconciles delivery-app payouts against your orders, so your bookkeeper or accountant starts from clean records.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="max-width:760px;margin:22px auto 0;text-align:center;color:var(--gray);font-size:15.5px;">The floor, the line, the recipes and the decisions stay with you and your team: pricing, staffing, vendors, comps and refunds.</p>
+  </div>
+</section>
 
 <!-- WHY VRA -->
 <section id="why">
@@ -618,28 +706,28 @@ html{scroll-padding-top:148px;}
     <div class="section-head">
       <div class="kicker">Why VRA</div>
       <h2>Virtual Assistants Trained for Restaurants and Restaurant Groups</h2>
-      <p>VRA was founded to give restaurant owners trained virtual assistance for reservations, vendor coordination, and online ordering &mdash; with a hassle-free process from search to onboarding. The same desk runs across the rest of food and beverage: bars and taprooms, caf&eacute;s and coffee shops, <a href="/insights/virtual-assistant-for-catering-and-events">catering operations and private-event kitchens</a>, and multi-location groups running one admin desk across several rooms.</p>
+      <p>VRA places trained virtual assistants with restaurant owners for reservations, vendor coordination and online ordering. The same desk runs across the rest of food and beverage: bars and taprooms, caf&eacute;s and coffee shops, <a href="/insights/virtual-assistant-for-catering-and-events">catering operations and private-event kitchens</a>, and multi-location groups running one admin desk across several rooms.</p>
     </div>
     <div class="card-grid">
       <div class="card">
         <div class="icon">&#10003;</div>
         <h3>Screened, Then Trained</h3>
-        <p>Every restaurant virtual assistant we place has made it through our screening and a mandatory 4-week training program — covering scheduling systems and vendor coordination — before client work. Restaurant clients also lean heavily on social media and promotion, so VAs matched to restaurants can add our Social & Selling marketing certification — covering social content creation, short-form video, and brand voice — giving you a generalist who can administer your online presence alongside the day-to-day. Because mastering one industry workflow means picking up another quickly, we commit to 90% proficiency in your systems within 5 business days of starting with you.</p>
+        <p>Every restaurant virtual assistant we place completes a mandatory 4-week, instructor-led training program before client work, covering scheduling systems and vendor coordination. Only 0.89% of applicants make it through our screening and training. We commit to 90% proficiency in your systems within 5 business days of starting with you, whether that is your POS, your reservation book or your delivery-app dashboards. If promotion matters to your restaurant, your assistant can add our Social &amp; Selling marketing certification &mdash; covering social content creation, short-form video, and brand voice &mdash; so one person can administer your online presence alongside the day-to-day.</p>
       </div>
       <div class="card">
         <div class="icon">&#10003;</div>
         <h3>Matched to Your Business</h3>
-        <p>Matching starts with your free <a href="/needs-assessment">Needs Assessment</a> &mdash; a two-minute breakdown of where you actually need help. From there, every VA is screened with a DISC Assessment and a Keller Personality Assessment for fit and fast-learning ability.</p>
+        <p>Matching starts with your free <a href="/needs-assessment">Needs Assessment</a> &mdash; a two-minute breakdown of where your hours go, whether that is the phone, the vendors, the delivery apps or the reviews. Every assistant is screened with a DISC Assessment and a Keller Personality Assessment for fit and fast-learning ability, and the same named person works with you each day, so they learn your room, your regulars and your standards.</p>
       </div>
       <div class="card">
         <div class="icon">&#10003;</div>
         <h3>Business Support</h3>
-        <p>Support continues after your VA starts, with check-ins at 14, 30, 60, and 90 days. If the fit still isn't right, swap in a different VA at any point, at no extra cost &mdash; no trial window, no fine print.</p>
+        <p>Check-ins at 14, 30, 60 and 90 days keep the work on track while service goes on. If the match is not right, swap in a different assistant at any point, at no extra cost &mdash; no trial window, no fine print.</p>
       </div>
       <div class="card">
         <div class="icon">&#10003;</div>
-        <h3>Built Differently</h3>
-        <p>A traditional VA agency may lock you into tiered pricing, time-boxed trial guarantees, or a generic assistant with no industry training. VRA doesn't &mdash; backed by a $1 million Errors &amp; Omissions insurance policy for added peace of mind.</p>
+        <h3>Built Around Your Service Hours</h3>
+        <p>Your assistant&rsquo;s hours are set by you, evenings or overnight if you need them, at the same flat rate with no after-hours upcharge. One flat monthly rate, no tiers and no per-task menu. Placements are backed by a $1 million Errors &amp; Omissions insurance policy.</p>
       </div>
     </div>
   </div>
@@ -652,7 +740,7 @@ html{scroll-padding-top:148px;}
       <div class="kicker">What Your VA Can Do</div>
       <h2>Virtual Assistant Services for Restaurants</h2>
       <p>Deciding what to hand off first? See <a href="/insights/restaurant-virtual-assistant-tasks">the restaurant admin you can hand off, and what to keep</a>.</p>
-      <p>Every VRA restaurant VA is trained on the day-to-day of running a restaurant's front-of-house admin — not just general tasks.</p>
+      <p>Every VRA restaurant virtual assistant is trained on the day-to-day admin of a restaurant &mdash; the desk work around service, not just general tasks.</p>
       <p>Your assistant arrives able to work across the systems a restaurant runs on — point of sale, reservations, staff scheduling, bookkeeping and the delivery platforms — inside your own accounts, in whichever tools you already use.</p>
     </div>
     <div class="service-grid">
@@ -677,12 +765,14 @@ html{scroll-padding-top:148px;}
           <li>Draft staff schedules built in 7shifts from your template and your managers&rsquo; availability, for your approval</li>
           <li>Invoices matched to purchase orders and delivery receipts, and vendor payments prepared or processed with your approval</li>
           <li>Delivery-app payouts reconciled against your orders</li>
+          <li>Point-of-sale and inventory reports pulled and reconciled against your invoices, with the variances flagged for you</li>
+          <li>Hours and timesheets prepared for your approval ahead of payroll</li>
         </ul>
       </div>
       <div class="service-card">
-        <h3>Reviews, Listings &amp; Marketing</h3>
+        <h3>Review Management, Listings &amp; Marketing</h3>
         <ul>
-          <li>Review monitoring and replies in your voice across Google, Yelp and the delivery apps</li>
+          <li>Review monitoring and replies in your voice across Google, Yelp, TripAdvisor and the delivery apps</li>
           <li>Google Business Profile upkeep &mdash; hours, holiday closures, photos and menu links</li>
           <li>Social content scheduling and short-form video assembled in Canva</li>
           <li>Email and text promotions to your guest list</li>
@@ -728,7 +818,8 @@ html{scroll-padding-top:148px;}
         <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
         <p class="testimonial-quote-lg">&ldquo;I think she&rsquo;s been doing a phenomenal job. She&rsquo;s made my life so much easier.&rdquo;</p>
         <div class="testimonial-name-lg">Rayan Saleh</div>
-        <div class="testimonial-role-lg">Owner | The Butcher's Grille</div>
+        <div class="testimonial-role-lg">Owner | The Butcher&rsquo;s Grille</div>
+        <p style="margin-top:18px;font-size:14px;"><a href="/reviews" style="font-weight:700;color:var(--blue);">See every client check-in &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -740,7 +831,7 @@ html{scroll-padding-top:148px;}
     <div class="section-head" style="max-width:900px;">
       <div class="kicker">Pricing at a Glance</div>
       <h2>Transparent, Flat-Rate Pricing</h2>
-      <p>No matter your industry or the skills your VA specializes in, pricing doesn't change &mdash; no tiers, no upcharges, just one flat rate for reserved hours, not a per-task menu. If you are pricing this against a part-time hire, <a href="/insights/virtual-assistant-cost">what the monthly figure includes</a> sets out what sits inside the monthly figure.</p>
+      <p>One flat rate for reserved hours that you set, evenings or overnight if you need them, with no after-hours upcharge &mdash; no tiers, no per-task menu. If you are pricing this against a part-time hire, <a href="/insights/virtual-assistant-cost">what the monthly figure includes</a> sets out what sits inside the monthly figure.</p>
     </div>
     <div class="pricing-grid">
       <div class="pricing-card">
@@ -750,7 +841,7 @@ html{scroll-padding-top:148px;}
           <li>40 hours/week</li>
           <li>Invoiced on the 20th of each month</li>
         </ul>
-        <div class="price-best">Best for: ongoing admin, CRM management, full inbox/calendar ownership, or any business that needs a consistent full-day presence.</div>
+        <div class="price-best">Best for: restaurant groups and busy rooms that want vendor follow-up, invoices, reservations, menu updates and review replies covered across the week.</div>
       </div>
       <div class="pricing-card">
         <div class="price-tag">$800<span>/month</span></div>
@@ -759,7 +850,7 @@ html{scroll-padding-top:148px;}
           <li>20 hours/week</li>
           <li>Invoiced on the 20th of each month</li>
         </ul>
-        <div class="price-best">Best for: easing into delegation, seasonal support, or lighter task loads.</div>
+        <div class="price-best">Best for: a single restaurant starting with one hand-off &mdash; the vendor desk, the delivery-app menus, the reviews or the reservation book. 20 hours a week can be four hours a day over five days, or whichever hours fit your service.</div>
       </div>
     </div>
     <div class="pricing-note">
@@ -781,7 +872,7 @@ html{scroll-padding-top:148px;}
     <div class="faq-list">
       <details open>
         <summary>What does a restaurant virtual assistant do?</summary>
-        <p>Reservations and confirmations in OpenTable, Resy or Tock; vendor coordination and purchase orders; menu and price updates in your point of sale and on the delivery apps; review replies across Google, Yelp and the delivery platforms; invoice entry and vendor list upkeep in QuickBooks; and draft staff schedules in 7shifts for your approval. Your assistant works inside the accounts you already have.</p>
+        <p>Reservations and confirmations in OpenTable, Resy or Tock; vendor coordination and purchase orders; menu and price updates in your point of sale and on the delivery apps; review replies across Google, Yelp, TripAdvisor and the delivery platforms; invoice entry and vendor list upkeep in QuickBooks; and draft staff schedules in 7shifts for your approval. Your assistant works inside the accounts you already have. The floor, the line, the recipes and the decisions stay with you and your team: pricing, staffing, vendors, comps and refunds.</p>
       </details>
       <details>
         <summary>Can an assistant keep our menus and delivery apps in sync?</summary>
@@ -789,7 +880,7 @@ html{scroll-padding-top:148px;}
       </details>
       <details>
         <summary>Our busiest hours are nights and weekends. Does that work?</summary>
-        <p>Your assistant&rsquo;s hours are set by you, evenings or overnight if you need them, at the same flat rate with no after-hours upcharge. Weekend coverage can be requested; tell us the days you need and we will tell you what we can fill. What an assistant covers is everything around service &mdash; reservations and confirmations, phone and message coverage, ordering, menu updates, invoices and review responses.</p>
+        <p>Your assistant&rsquo;s hours are set by you, evenings or overnight if you need them, at the same flat rate with no after-hours upcharge. Weekend coverage can be requested; tell us the days you need and we will tell you what we can fill. Some of the work happens live on the hours you choose: calls forward to your assistant, and reservations are taken and confirmed. The rest happens behind the scenes: vendor follow-up, ordering, invoices, menu updates across the delivery apps and review responses.</p>
       </details>
       <details>
         <summary>Do you work with chefs and kitchen managers, or only owners?</summary>
@@ -797,7 +888,11 @@ html{scroll-padding-top:148px;}
       </details>
       <details>
         <summary>Can a single-location restaurant afford this?</summary>
-        <p>Yes. Part-time is $800 a month for 20 hours a week, full-time $1,500 for 40, flat either way with no after-hours upcharge. Reservations, vendor follow-up, menu and delivery-app updates and review responses do not need forty hours at a single site, so you are not buying a full-time salary to get the phone covered. If you are weighing it against a payroll hire, <a href="/insights/virtual-assistant-or-first-employee">we set the two side by side</a>.</p>
+        <p>Yes. Full-time is $1,500 a month for 40 hours a week and part-time is $800 for 20, flat either way with no after-hours upcharge. Reservations, vendor follow-up, menu and delivery-app updates and review responses do not need forty hours at a single site, so you are not buying a full-time salary to get the phone covered. If you are weighing it against a payroll hire, <a href="/insights/virtual-assistant-or-first-employee">we set the two side by side</a>.</p>
+      </details>
+      <details>
+        <summary>Where should a restaurant start?</summary>
+        <p>Start with the group of tasks that takes the biggest share of your hours or costs you real money when it slips: the vendor desk, the delivery-app menus, the reservation book or the reviews. Hand that over, and add the next group once it comes back right. If you would rather start narrow, give your assistant one system and widen it once you have seen the work. Full-time is $1,500 a month for 40 hours a week; part-time is $800 for 20.</p>
       </details>
       <details>
         <summary>Can one assistant support several restaurant locations?</summary>
@@ -824,12 +919,16 @@ html{scroll-padding-top:148px;}
         <p>You keep what you run. Your assistant arrives able to work across the systems a restaurant runs on &mdash; point of sale, reservations, staff scheduling, bookkeeping and the delivery platforms &mdash; so the one you already use is the one they work in. Toast, Square or Clover at the counter; OpenTable, Resy or Tock on the book; 7shifts for schedules; QuickBooks for invoices. We commit to 90% proficiency in your systems within 5 business days of starting with you.</p>
       </details>
       <details>
+        <summary>How quickly can an assistant start?</summary>
+        <p>Matching starts with the free two-minute Needs Assessment. Once you select your assistant, they can start within 24 hours of selection. We commit to 90% proficiency in your systems within 5 business days of starting with you.</p>
+      </details>
+      <details>
         <summary>What access does an assistant need to our systems?</summary>
         <p>Whatever you decide to grant, and no more. You set the permissions in each account &mdash; a reservation platform login, a delivery-app dashboard, a shared inbox &mdash; at the level the work needs. VRA assistants sign a confidentiality agreement, and VRA will sign your own NDA on request. Placements are backed by a $1 million Errors &amp; Omissions policy. If you would rather start narrow, give your assistant one system and widen it once you have seen the work.</p>
       </details>
       <details>
         <summary>We already use an answering service or AI phone tool. How is an assistant different?</summary>
-        <p>An answering service or AI phone tool picks up the phone. An assistant carries the task to the end &mdash; books the table, updates the menu that caused the question, chases the vendor who missed the delivery and replies to the review that came out of it. The same named person does it each day, so they learn your room, your regulars and your standards. And the hours are yours to set, evenings included, so the coverage sits where your service actually is. We walk through <a href="/insights/restaurant-virtual-assistant-tasks">where a person beats a phone tool, and where it does not</a>.</p>
+        <p>An answering service or AI phone tool picks up the phone. An assistant carries the task to the end &mdash; books the table, updates the menu that caused the question, chases the vendor who missed the delivery and replies to the review that came out of it. The same named person does it each day, so they learn your room, your regulars and your standards. And the hours are yours to set, evenings included, so the coverage sits where your service actually is. If you already use an automated tool, an assistant can work alongside it and pick up what it can&rsquo;t handle. We walk through <a href="/insights/restaurant-virtual-assistant-tasks">where a person beats a phone tool, and where it does not</a>.</p>
       </details>
       <details>
         <summary>Can an assistant handle delivery-app disputes and missing-item claims?</summary>
@@ -849,15 +948,15 @@ html{scroll-padding-top:148px;}
       <p>VRA trains virtual assistants across industries &mdash; explore what a VA looks like for your line of work.</p>
     </div>
     <div class="industry-row">
+      <a class="industry-pill" href="/hospitality-virtual-assistant">Hospitality &amp; Resorts</a>
+      <a class="industry-pill" href="/small-business-virtual-assistant">Small Business</a>
+      <a class="industry-pill" href="/home-services-virtual-assistant">Home Services &amp; Trades</a>
+      <a class="industry-pill" href="/sales-service-teams-virtual-assistant">Sales &amp; Service Teams</a>
+      <a class="industry-pill" href="/accounting-virtual-assistant">Accounting &amp; Tax</a>
       <a class="industry-pill" href="/real-estate-virtual-assistant">Real Estate</a>
       <a class="industry-pill" href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
       <a class="industry-pill" href="/title-escrow-virtual-assistant">Title Companies &amp; Escrow</a>
       <a class="industry-pill" href="/mortgage-virtual-assistant">Mortgage &amp; Lending</a>
-      <a class="industry-pill" href="/hospitality-virtual-assistant">Hospitality &amp; Resorts</a>
-      <a class="industry-pill" href="/home-services-virtual-assistant">Home Services &amp; Trades</a>
-      <a class="industry-pill" href="/sales-service-teams-virtual-assistant">Sales &amp; Service Teams</a>
-      <a class="industry-pill" href="/small-business-virtual-assistant">Small Business</a>
-      <a class="industry-pill" href="/accounting-virtual-assistant">Accounting &amp; Tax</a>
       <a class="industry-pill" href="/real-estate-investor-virtual-assistant">Real Estate Investors</a>
       <a class="industry-pill" href="/property-management-virtual-assistant">Landlords &amp; Property Managers</a>
     </div>
@@ -869,44 +968,10 @@ html{scroll-padding-top:148px;}
   <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
     <div style="flex:1 1 440px;">
       <div class="kicker" style="margin-bottom:6px;">Free Guide</div>
-      <h2 style="font-size:22px;margin-bottom:6px;">Not ready to talk yet? Take the playbook.</h2>
-      <p style="color:var(--gray);font-size:16px;margin:0;">Ten email scripts and eleven templates for handing off work so it comes back right &mdash; the part most owners get wrong long before they hire anyone. Instant download, no sales call.</p>
+      <h2 style="font-size:22px;margin-bottom:6px;">Want to see the hand-off first? Take the playbook.</h2>
+      <p style="color:var(--gray);font-size:16px;margin:0;">Ten email scripts and eleven templates for handing off work so it comes back right: assigning a task, chasing it and defining &ldquo;done right.&rdquo; Instant download, no sales call.</p>
     </div>
     <a href="/delegation-guide" class="btn btn-outline" style="flex-shrink:0;">Get the Free Guide</a>
-  </div>
-</section>
-
-<!-- CLIENT PROOF: THE FIRST NINETY DAYS -->
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">The First Ninety Days</div>
-      <h2>What Changes, and When</h2>
-      <p>VRA checks in with every client at 14, 30, 60 and 90 days. These four run four different businesses &mdash; a restaurant, an accounting practice, a vacation rental operation and a mortgage office &mdash; and the arc is the same one.</p>
-    </div>
-    <ol class="arc">
-      <li class="arc-step">
-        <div class="arc-day">14 days</div>
-        <p class="arc-quote">&ldquo;I don&rsquo;t know how I made it this long without even having a VA. She&rsquo;s been juggling so many things. She&rsquo;s been super flexible, and she&rsquo;s just making my life easier.&rdquo;</p>
-        <div class="arc-who">Rayan Saleh &middot; Owner, The Butcher&rsquo;s Grille &middot; <a href="/watch/rayan-saleh-14-day-check-in">Watch the check-in &rarr;</a></div>
-      </li>
-      <li class="arc-step">
-        <div class="arc-day">30 days</div>
-        <p class="arc-quote">&ldquo;He&rsquo;s helped me make sure things that have been falling through the cracks no longer fall through the cracks, and keeping me honest on everything that I have going on.&rdquo;</p>
-        <div class="arc-who">Austin Galvez &middot; CPA, Ratio Fortis &middot; <a href="/watch/austin-galvez-30-day-check-in">Watch the check-in &rarr;</a></div>
-      </li>
-      <li class="arc-step">
-        <div class="arc-day">60 days</div>
-        <p class="arc-quote">&ldquo;She created a website. She&rsquo;s created social media sites. And she is learning QuickBooks to help keep track of it all as well.&rdquo;</p>
-        <div class="arc-who">Clay Stagg &middot; River Road Reservations &middot; <a href="/watch/clay-stagg-60-day-check-in">Watch the check-in &rarr;</a></div>
-      </li>
-      <li class="arc-step">
-        <div class="arc-day">90 days</div>
-        <p class="arc-quote">&ldquo;He has been able to take ownership of an inbox for me, and he has been able to keep on top of that inbox and respond back to clients and referral partners.&rdquo;</p>
-        <div class="arc-who">James Del Bosque &middot; GFS Home Loans &middot; <a href="/watch/james-del-bosque-90-day-check-in">Watch the check-in &rarr;</a></div>
-      </li>
-    </ol>
-    <p style="text-align:center;margin-top:26px;"><a href="/reviews" style="font-weight:700;color:var(--blue);">See every client check-in &rarr;</a></p>
   </div>
 </section>
 
@@ -914,8 +979,8 @@ html{scroll-padding-top:148px;}
 <section>
   <div class="wrap">
     <div class="cta-banner">
-      <h2>Ready to Get Your Time Back?</h2>
-      <p>Schedule a free consultation and we'll walk you through the process, answer your questions, and get you matched with the right Virtual Assistant.</p>
+      <h2>Want the Vendor Calls and Menu Updates Off Your Plate?</h2>
+      <p>Book a free strategy session. Bring the list of what lands on your desk, or we&rsquo;ll build it together &mdash; we&rsquo;ll map what you&rsquo;d hand off first, whether that is the vendor desk, the delivery apps, the reservation book or the reviews.</p>
       <a href="/consult?utm_source=vra-site&amp;utm_medium=cta&amp;utm_campaign=consult&amp;utm_content=restaurant-virtual-assistant" target="_blank" rel="noopener" class="btn btn-primary">Book a Free Strategy Session</a>
     </div>
   </div>
@@ -935,7 +1000,7 @@ html{scroll-padding-top:148px;}
   "url": "https://vra.global/restaurant-virtual-assistant",
   "name": "Restaurant Virtual Assistant for Owners & Groups | VRA",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-12-02",
+  "dateModified": "2026-12-03",
   "author": {
     "@type": "Person",
     "@id": "https://vra.global/#michael-bossart",
