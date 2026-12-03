@@ -42,7 +42,9 @@
     { quote: "She has saved so much time in my day-to-day.",
       by: "Brandon Lara &middot; 90-day check-in" },
     { quote: "Excellent. Exceeding expectations, for sure.",
-      by: "Quinton Randel &middot; EIDLexit" }
+      by: "Quinton Randel &middot; EIDLexit" },
+    { quote: "I did not expect what I'm getting from my virtual assistant.",
+      by: "Briana Thomas, Real Estate Agent &middot; Collective Realty Co." }
   ];
 
   var STARS = '&#9733;&#9733;&#9733;&#9733;&#9733;';
