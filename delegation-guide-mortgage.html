@@ -602,6 +602,70 @@ html{scroll-padding-top:148px;}
       </span>
     </div>
   </div>
+
+  <!-- standing guide offer: slim bottom bar, dismissible, remembers the dismissal -->
+  <div id="vra-guide-bar" hidden>
+    <p><strong id="vra-guide-text"></strong></p>
+    <a id="vra-guide-link" href="/delegation-guide" class="btn btn-primary">Get the guide</a>
+    <button type="button" id="vra-guide-close" aria-label="Close this offer">&times;</button>
+  </div>
+  <style>
+    #vra-guide-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;justify-content:center;
+      gap:18px;flex-wrap:wrap;padding:14px 56px 14px 20px;background:var(--darker-blue,#0b2740);color:#fff;
+      box-shadow:0 -2px 18px rgba(0,0,0,.18);}
+    #vra-guide-bar.is-on{display:flex;}
+    #vra-guide-bar p{margin:0;font-size:15.5px;line-height:1.45;color:#fff;}
+    #vra-guide-bar .btn{white-space:nowrap;}
+    #vra-guide-close{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;
+      font-size:26px;line-height:1;cursor:pointer;padding:4px 8px;opacity:.75;}
+    #vra-guide-close:hover{opacity:1;}
+    @media (max-width:640px){
+      #vra-guide-bar{padding:12px 46px 12px 16px;gap:10px;}
+      #vra-guide-bar p{font-size:14.5px;flex:1 1 100%;}
+    }
+    @media (prefers-reduced-motion:no-preference){#vra-guide-bar.is-on{animation:vraGuideUp .25s ease-out;}}
+    @keyframes vraGuideUp{from{transform:translateY(100%);}to{transform:translateY(0);}}
+  </style>
+  <script>
+  (function(){
+    var path = location.pathname;
+    if (path.indexOf('/delegation-guide') === 0 || path.indexOf('/consult') === 0) return;
+    var pick = [
+      [/(mortgage|loan-officer)/, '/delegation-guide-mortgage',
+       'Free guide for loan officers: delegation scripts and templates, 28 pages.'],
+      [/(^\/kw-|keller-williams-leadership|market-center)/, '/delegation-guide-market-center',
+       'Free guide for market centers: delegation scripts and templates, 28 pages.'],
+      [/(real-estate|transaction-coordinator|keller-williams-agent|listing|an-agent)/,
+       '/delegation-guide-real-estate',
+       'Free guide for agents: what to hand off first, with the scripts. 27 pages.'],
+      [/.*/, '/delegation-guide',
+       'Free guide: delegation scripts and templates for owners, 27 pages.']
+    ];
+    var href = '/delegation-guide', text = pick[pick.length-1][2];
+    for (var i=0;i<pick.length;i++){ if (pick[i][0].test(path)){ href=pick[i][1]; text=pick[i][2]; break; } }
+    var KEY = 'vraGuideBarClosed';
+    try { if (localStorage.getItem(KEY)) return; } catch(e){}
+    var bar = document.getElementById('vra-guide-bar');
+    if (!bar) return;
+    document.getElementById('vra-guide-text').textContent = text;
+    var link = document.getElementById('vra-guide-link');
+    link.href = href + '?utm_source=vra-site&utm_medium=guide-bar&utm_campaign=delegation-guide';
+    var shown = false;
+    function show(){
+      if (shown) return; shown = true;
+      bar.hidden = false; bar.classList.add('is-on');
+      window.removeEventListener('scroll', onScroll);
+    }
+    function onScroll(){ if (window.scrollY > 600) show(); }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+    document.getElementById('vra-guide-close').addEventListener('click', function(){
+      bar.classList.remove('is-on'); bar.hidden = true;
+      try { localStorage.setItem(KEY, '1'); } catch(e){}
+    });
+    link.addEventListener('click', function(){ try { localStorage.setItem(KEY,'1'); } catch(e){} });
+  })();
+  </script>
 </footer>
 
 <script>
