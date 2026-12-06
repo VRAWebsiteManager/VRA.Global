@@ -476,6 +476,12 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://vra.global/sell-a-company-not-a-job</loc>
+<lastmod>2026-12-06</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://vra.global/delegation-guide-market-center</loc>
 <lastmod>2026-11-22</lastmod>
 <changefreq>monthly</changefreq>
@@ -858,7 +864,7 @@
 </url>
 <url>
 <loc>https://vra.global/site-map</loc>
-<lastmod>2026-12-04</lastmod>
+<lastmod>2026-12-06</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>
