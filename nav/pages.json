@@ -51,6 +51,10 @@
         "path": "/title-escrow-virtual-assistant"
       },
       {
+        "title": "Title File Setup in Qualia",
+        "path": "/title-file-setup-virtual-assistant"
+      },
+      {
         "title": "Insurance Agencies",
         "path": "/insurance-agency-virtual-assistant"
       },
