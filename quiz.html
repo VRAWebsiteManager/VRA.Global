@@ -66,7 +66,7 @@
   "name": "What's Your Delegation Level? | VRA",
   "description": "A 2-minute quiz. Answer seven questions and see roughly how many hours a week you could hand off, and which five tasks are worth starting with.",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-16",
   "publisher": {
     "@type": "Organization",
     "@id": "https://vra.global/#organization",
@@ -898,7 +898,7 @@ html{scroll-padding-top:148px;}
     $("fLevel").value = lv.name; $("fHours").value = lo + "-" + hi;
     $("fBiz").value = (LBL.biz[ans.biz] || ans.biz || "");
     $("fAnswers").value = summarize(lv.name, lo, hi, list);
-    $("fSubject").value = "Quiz: " + (LBL.biz[ans.biz] || "Unknown") + " \u2014 " + lv.name
+    $("fSubject").value = "VRA website lead: quiz \u2014 " + (LBL.biz[ans.biz] || "Unknown") + " \u2014 " + lv.name
                         + " (" + lo + "-" + hi + " hrs)";
     play.hidden = true; res.hidden = false;
     res.scrollIntoView({ behavior: "smooth", block: "start" });
