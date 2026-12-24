@@ -66,7 +66,7 @@
   "name": "What's Your Delegation Level? | VRA",
   "description": "A 2-minute quiz. Answer seven questions and see roughly how many hours a week you could hand off, and which five tasks are worth starting with.",
   "datePublished": "2026-10-28",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-24",
   "publisher": {
     "@type": "Organization",
     "@id": "https://vra.global/#organization",
@@ -521,9 +521,9 @@ html{scroll-padding-top:148px;}
           <p>Your plan is on this page and the button above saves it. If you would rather we sent it, we will &mdash; with a short note on how to hand the first task over. A person writes that, so look for it later today.</p>
           <form id="qForm" action="https://formspree.io/f/mgaolpwb" method="POST">
             <div class="qfields">
-              <input type="text" name="name" placeholder="First name" autocomplete="given-name" required>
-              <input type="email" name="email" placeholder="Email" autocomplete="email" required>
-              <select name="heard">
+              <input type="text" name="name" aria-label="First name" placeholder="First name" autocomplete="given-name" required>
+              <input type="email" name="email" aria-label="Email" placeholder="Email" autocomplete="email" required>
+              <select name="heard" aria-label="How did you hear about us?">
                 <option value="">How did you hear about us? (optional)</option>
                 <option>A referral from someone I know</option>
                 <option>Google search</option>
