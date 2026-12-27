@@ -146,6 +146,10 @@ def _nav_spans(text):
         for m in re.finditer(r'<%s>.*?</%s>' % (tag, tag), text, re.S):
             spans.append((text.count('\n', 0, m.start()) + 1,
                           text.count('\n', 0, m.end()) + 1))
+    # The sitewide partner-tracking snippet in <head> is plumbing, not content.
+    for m in re.finditer(r'<script>\(function\(w\)\{w\.fpr=.*?partner-tracking\.js" defer></script>', text, re.S):
+        spans.append((text.count('\n', 0, m.start()) + 1,
+                      text.count('\n', 0, m.end()) + 1))
     return spans
 
 

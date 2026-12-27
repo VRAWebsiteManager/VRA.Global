@@ -59,8 +59,11 @@
     var refHost = label(hostOf(document.referrer || ''));
     var source = '';
 
+    var fprCode = query('fpr');               // referral partner link
     if (tagged) {
       source = tagged.slice(0, 80);
+    } else if (fprCode) {
+      source = 'partner/' + fprCode.slice(0, 60);
     } else if (utmSource) {
       source = utmSource + (utmCampaign ? '/' + utmCampaign : '');
     } else if (refHost && refHost !== 'vra.global') {
@@ -166,6 +169,9 @@
      already records which page the button sat on, which is the last touch. If
      first touch is unknown the link is left exactly as authored. */
   function tagConsultLinks() {
+    /* A saved partner or campaign landing (js/partner-tracking.js, 90-day
+       cookie) owns the /consult UTMs, so leave those links to it. */
+    if (/(?:^|; )vra_attr=/.test(document.cookie)) return;
     var ft = first || current();
     if (!ft || !ft.source) return;
     var links = document.querySelectorAll('a[href*="/consult"]');
