@@ -25,7 +25,7 @@ FOOTER = io.open(os.path.join(ROOT, 'nav/footer.html'), encoding='utf-8').read()
 
 def pages():
     out = []
-    for p in sorted(glob.glob('*.html') + glob.glob('insights/*.html') + glob.glob('watch/*.html')):
+    for p in sorted(glob.glob('*.html') + glob.glob('insights/*.html') + glob.glob('watch/*.html') + glob.glob('partners/*.html')):
         s = io.open(p, encoding='utf-8').read()
         if '<header>' in s and '<footer>' in s:
             out.append(p)

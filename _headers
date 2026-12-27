@@ -8,3 +8,8 @@
 # content. Crawlable so the header is read, never indexable as a page.
 /nav/*
   X-Robots-Tag: noindex
+
+# Partner landing pages (scripts/build_partner_pages.py): reached only through a
+# partner's own link, never indexed. Each page also carries a noindex meta tag.
+/partners/*
+  X-Robots-Tag: noindex

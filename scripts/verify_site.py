@@ -86,7 +86,7 @@ def visible_text(s):
 
 def check_pages():
     bad = []
-    files = [f for f in sorted(glob.glob('*.html') + glob.glob('insights/*.html') + glob.glob('watch/*.html'))
+    files = [f for f in sorted(glob.glob('*.html') + glob.glob('insights/*.html') + glob.glob('watch/*.html') + glob.glob('partners/*.html'))
              if not os.path.basename(f).startswith('google')]
     for f in files:
         s = io.open(f, encoding='utf-8').read()

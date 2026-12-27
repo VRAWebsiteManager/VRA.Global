@@ -1,0 +1,87 @@
+{
+  "real-estate-first-hire": {
+    "title": "Your First Real Estate Assistant | VRA",
+    "description": "Hiring your first real estate assistant? VRA places screened, trained virtual assistants at a flat $1,500 a month full-time or $800 a month part-time.",
+    "headline": "Your First Assistant, Trained Before Day One",
+    "decision_heading": "Which Hire Comes First",
+    "decision": "Most agents reach the point where transaction paperwork, MLS updates and client follow-up take more hours than selling, and the first hire decides whether those hours come back to you or stay buried in admin.",
+    "tasks": [
+      "Transaction coordination from contract to close, with every date calendared and chased",
+      "MLS listing updates and photo and document uploads",
+      "Buyer and seller updates by call and email",
+      "CRM and database management, so past clients keep hearing from you",
+      "Showing and open house scheduling",
+      "Listing marketing prepared for your approval"
+    ],
+    "link_href": "/first-hire-real-estate-agent",
+    "link_text": "What role should a real estate agent hire first?"
+  },
+  "loan-officer-first-hire": {
+    "title": "Your First Loan Officer Assistant | VRA",
+    "description": "Hiring your first loan officer assistant? VRA places screened, trained virtual assistants at a flat $1,500 a month full-time or $800 a month part-time.",
+    "headline": "Your First Assistant, Built Around Your Pipeline",
+    "decision_heading": "Licensed Assistant or Virtual Assistant",
+    "decision": "Loan officers usually hire when borrower follow-up, document chasing and referral partner calls start crowding out origination, and much of that work goes to a trained virtual assistant while licensed work stays with your licensed staff.",
+    "tasks": [
+      "Borrower communication and document follow-up",
+      "Pipeline tracking and status updates, so borrowers hear from you first",
+      "Appointment scheduling and calendar management",
+      "Referral partner communication",
+      "CRM and database management",
+      "Social content, email campaigns and review requests"
+    ],
+    "link_href": "/insights/loan-officer-assistant-vs-virtual-assistant",
+    "link_text": "Loan officer assistant or virtual assistant?"
+  },
+  "home-services-first-hire": {
+    "title": "Office Help for Home Service Businesses | VRA",
+    "description": "Hiring your first office help for a home service business? VRA places trained virtual assistants at $1,500 a month full-time or $800 a month part-time.",
+    "headline": "Office Help That Keeps Your Crews Booked",
+    "decision_heading": "When the Office Runs From the Truck",
+    "decision": "Most home service owners run the office from the truck until missed calls and unsent invoices start costing jobs, and the first office hire decides whether the phone gets answered while you are on site.",
+    "tasks": [
+      "Answering and returning customer calls during your business hours",
+      "Booking jobs and estimates into your scheduling software",
+      "Confirmations, reminders and reschedules",
+      "Follow-up on unsold estimates",
+      "Invoicing, payment reminders and calls on past-due invoices",
+      "Maintenance plan and seasonal service reminders"
+    ],
+    "link_href": "/home-services-virtual-assistant",
+    "link_text": "How a home services virtual assistant works"
+  },
+  "small-business-first-hire": {
+    "title": "Your First Hire for a Small Business | VRA",
+    "description": "Making your first hire? VRA places screened, trained virtual assistants for small business owners at $1,500 a month full-time or $800 a month part-time.",
+    "headline": "Your First Hire, Screened and Trained",
+    "decision_heading": "Virtual Assistant or First Employee",
+    "decision": "Most owners hire for the first time when the inbox, the invoicing and the scheduling take the hours that should go to customers, and the choice is between taking on an employee or handing that work to a trained assistant first.",
+    "tasks": [
+      "Inbox and calendar management",
+      "Client communication and follow-up",
+      "Invoicing, reporting and calls on past-due invoices",
+      "Bookkeeping support, with payroll prepared for your approval",
+      "Bids, quotes and proposals prepared from your templates",
+      "Standard operating procedures written as your assistant learns them"
+    ],
+    "link_href": "/insights/virtual-assistant-or-first-employee",
+    "link_text": "Virtual assistant or first employee?"
+  },
+  "business-sale": {
+    "title": "Make Your Business Run Without You | VRA",
+    "description": "Preparing to sell a business that depends on you? VRA places trained virtual assistants at $1,500 a month full-time or $800 a month part-time.",
+    "headline": "Make the Business Run Without You Before You Sell",
+    "decision_heading": "What a Buyer Is Paying For",
+    "decision": "Buyers discount a business that depends on its owner, and the fix is getting the procedures, the customer contact and the daily administration out of your head and into a company someone else can run.",
+    "tasks": [
+      "Your procedures written down as your assistant learns them",
+      "Daily administration handled without you touching it",
+      "Customer and supplier communication that sits with the company",
+      "Records and reports organized for diligence",
+      "Scheduling, inbox and invoicing kept current",
+      "An assistant who can stay with the business after the sale"
+    ],
+    "link_href": "/selling-your-business",
+    "link_text": "Preparing to sell? Make the business run without you."
+  }
+}
