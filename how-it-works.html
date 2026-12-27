@@ -104,7 +104,7 @@
   "name": "How It Works",
   "description": "How hiring a VRA assistant works: a thirty-minute Zoom, interviews with the assistants matched to you, and your choice. They start within 24 hours.",
   "datePublished": "2026-10-19",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-27",
   "publisher": {"@type": "Organization", "@id": "https://vra.global/#organization", "name": "Virtual Realty Assistants"}
 }
 </script>
@@ -230,7 +230,7 @@ html{scroll-padding-top:148px;}
   .path-steps{display:flex;flex-direction:column;gap:18px;}
   .path-step{display:flex;gap:14px;align-items:flex-start;}
   .path-step .num{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--dark-blue);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;}
-  .path-step h4{font-size:15px;margin-bottom:2px;}
+  .path-step h3{font-size:15px;margin-bottom:2px;}
   .path-step p{font-size:13.5px;color:var(--gray);}
   @media(max-width:900px){.path-grid{grid-template-columns:1fr;}}
   /* FOOTER */
@@ -270,9 +270,13 @@ fpr("click");
 <body>
 
 <header>
+  <a class="skip-link" href="#main">Skip to content</a>
   <style>
   /* Nav styles live with the nav because the site has no build step and no
      shared stylesheet; keeping them here means one file to edit. */
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#fff;color:var(--dark-blue);padding:10px 16px;font-weight:700;border-radius:0 0 8px 0;text-decoration:none;}
+  .skip-link:focus{left:0;}
+  main:focus{outline:none;}
   .navitem{position:relative;}
   .navtop{font-family:inherit;font-size:13.5px;font-weight:600;color:var(--gray);background:none;border:none;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
   .navtop:hover,.navtop[aria-expanded="true"]{color:var(--dark-blue);}
@@ -316,7 +320,7 @@ fpr("click");
         <button class="navtop" aria-expanded="false" aria-haspopup="true">Who We Serve</button>
         <div class="navpanel cols2">
           <div>
-            <h4>Industries</h4>
+            <h4 role="presentation">Industries</h4>
             <a href="/real-estate-virtual-assistant">Real Estate</a>
             <a href="/luxury-real-estate-virtual-assistant">Luxury Real Estate</a>
             <a href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
@@ -345,7 +349,7 @@ fpr("click");
             <a href="/software-adoption-virtual-assistant">Software Adoption</a>
             <a href="/executive-virtual-assistant">Executive Assistants</a>
             <a href="/bilingual-virtual-assistant">Bilingual Assistants</a>
-            <h4 style="margin-top:16px;">Buying or Selling a Business</h4>
+            <h4 role="presentation" style="margin-top:16px;">Buying or Selling a Business</h4>
             <a href="/just-bought-a-business">Just Bought a Business</a>
             <a href="/selling-your-business">Selling Your Business</a>
             <a href="/business-brokers">Business Brokers</a>
@@ -450,6 +454,7 @@ fpr("click");
   });
   </script>
 </header>
+<main id="main" tabindex="-1">
 
 <section class="page-hero">
   <div class="wrap">
@@ -530,28 +535,28 @@ fpr("click");
           <div class="path-step">
             <div class="num">1</div>
             <div>
-              <h4><a href="/consult?utm_source=vra-site&amp;utm_medium=cta&amp;utm_campaign=consult&amp;utm_content=how-it-works" target="_blank" rel="noopener" style="color:var(--darker-blue);">Book the First Zoom</a></h4>
+              <h3><a href="/consult?utm_source=vra-site&amp;utm_medium=cta&amp;utm_campaign=consult&amp;utm_content=how-it-works" target="_blank" rel="noopener" style="color:var(--darker-blue);">Book the First Zoom</a></h3>
               <p>Thirty minutes to talk through what your business needs. We walk through the Needs Assessment together on the call &mdash; there is no form to fill in first.</p>
             </div>
           </div>
           <div class="path-step">
             <div class="num">2</div>
             <div>
-              <h4>We Match You With Assistants</h4>
+              <h3>We Match You With Assistants</h3>
               <p>We select assistants against what the Needs Assessment described, rather than sending whoever is next available.</p>
             </div>
           </div>
           <div class="path-step">
             <div class="num">3</div>
             <div>
-              <h4>Interview Them on a Second Zoom</h4>
+              <h3>Interview Them on a Second Zoom</h3>
               <p>Meet them yourself and choose the one who fits. The interview is not a screening round &mdash; everyone you meet has already cleared ours.</p>
             </div>
           </div>
           <div class="path-step">
             <div class="num">4</div>
             <div>
-              <h4>Hire &amp; Onboard</h4>
+              <h3>Hire &amp; Onboard</h3>
               <p>We handle the hiring and onboarding &mdash; once you select your VA, they can start within 24 hours of selection.</p>
             </div>
           </div>
@@ -615,11 +620,12 @@ fpr("click");
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h4>Industries</h4>
+        <h4 role="presentation">Industries</h4>
         <a href="/real-estate-virtual-assistant">Real Estate</a>
         <a href="/luxury-real-estate-virtual-assistant">Luxury Real Estate</a>
         <a href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
@@ -636,7 +642,7 @@ fpr("click");
         <a href="/site-map#industries">All industries &rarr;</a>
       </div>
       <div>
-        <h4>Buying or Selling a Business</h4>
+        <h4 role="presentation">Buying or Selling a Business</h4>
         <a href="/just-bought-a-business">Just Bought a Business</a>
         <a href="/selling-your-business">Selling Your Business</a>
         <a href="/business-brokers">Business Brokers</a>
@@ -644,7 +650,7 @@ fpr("click");
         <a href="/exit-planning-advisors">Exit Planning Advisors</a>
       </div>
       <div>
-        <h4>Resources</h4>
+        <h4 role="presentation">Resources</h4>
         <a href="/insights">Insights</a>
         <a href="/how-to-hire-a-virtual-assistant">How to Hire a VA</a>
         <a href="/delegation-guide">Delegation Guide</a>
@@ -654,7 +660,7 @@ fpr("click");
         <a href="/site-map">Site Map</a>
       </div>
       <div>
-        <h4>Company</h4>
+        <h4 role="presentation">Company</h4>
         <a href="/about">About</a>
         <a href="/how-it-works">How It Works</a>
         <a href="/pricing">Pricing</a>

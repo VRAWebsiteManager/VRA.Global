@@ -146,6 +146,10 @@ def _nav_spans(text):
         for m in re.finditer(r'<%s>.*?</%s>' % (tag, tag), text, re.S):
             spans.append((text.count('\n', 0, m.start()) + 1,
                           text.count('\n', 0, m.end()) + 1))
+    # The <main> landmark wrapper lines are structure, not content.
+    for m in re.finditer(r'^(?:<main id="main" tabindex="-1">|</main>)$', text, re.M):
+        n = text.count('\n', 0, m.start()) + 1
+        spans.append((n, n))
     # The sitewide partner-tracking snippet in <head> is plumbing, not content.
     for m in re.finditer(r'<script>\(function\(w\)\{w\.fpr=.*?partner-tracking\.js" defer></script>', text, re.S):
         spans.append((text.count('\n', 0, m.start()) + 1,

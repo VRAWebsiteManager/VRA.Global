@@ -1,7 +1,11 @@
 <header>
+  <a class="skip-link" href="#main">Skip to content</a>
   <style>
   /* Nav styles live with the nav because the site has no build step and no
      shared stylesheet; keeping them here means one file to edit. */
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#fff;color:var(--dark-blue);padding:10px 16px;font-weight:700;border-radius:0 0 8px 0;text-decoration:none;}
+  .skip-link:focus{left:0;}
+  main:focus{outline:none;}
   .navitem{position:relative;}
   .navtop{font-family:inherit;font-size:13.5px;font-weight:600;color:var(--gray);background:none;border:none;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
   .navtop:hover,.navtop[aria-expanded="true"]{color:var(--dark-blue);}
@@ -45,7 +49,7 @@
         <button class="navtop" aria-expanded="false" aria-haspopup="true">Who We Serve</button>
         <div class="navpanel cols2">
           <div>
-            <h4>Industries</h4>
+            <h4 role="presentation">Industries</h4>
             <a href="/real-estate-virtual-assistant">Real Estate</a>
             <a href="/luxury-real-estate-virtual-assistant">Luxury Real Estate</a>
             <a href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
@@ -74,7 +78,7 @@
             <a href="/software-adoption-virtual-assistant">Software Adoption</a>
             <a href="/executive-virtual-assistant">Executive Assistants</a>
             <a href="/bilingual-virtual-assistant">Bilingual Assistants</a>
-            <h4 style="margin-top:16px;">Buying or Selling a Business</h4>
+            <h4 role="presentation" style="margin-top:16px;">Buying or Selling a Business</h4>
             <a href="/just-bought-a-business">Just Bought a Business</a>
             <a href="/selling-your-business">Selling Your Business</a>
             <a href="/business-brokers">Business Brokers</a>

@@ -207,9 +207,13 @@ fpr("click");
 <body>
 
 <header>
+  <a class="skip-link" href="#main">Skip to content</a>
   <style>
   /* Nav styles live with the nav because the site has no build step and no
      shared stylesheet; keeping them here means one file to edit. */
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#fff;color:var(--dark-blue);padding:10px 16px;font-weight:700;border-radius:0 0 8px 0;text-decoration:none;}
+  .skip-link:focus{left:0;}
+  main:focus{outline:none;}
   .navitem{position:relative;}
   .navtop{font-family:inherit;font-size:13.5px;font-weight:600;color:var(--gray);background:none;border:none;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
   .navtop:hover,.navtop[aria-expanded="true"]{color:var(--dark-blue);}
@@ -253,7 +257,7 @@ fpr("click");
         <button class="navtop" aria-expanded="false" aria-haspopup="true">Who We Serve</button>
         <div class="navpanel cols2">
           <div>
-            <h4>Industries</h4>
+            <h4 role="presentation">Industries</h4>
             <a href="/real-estate-virtual-assistant">Real Estate</a>
             <a href="/luxury-real-estate-virtual-assistant">Luxury Real Estate</a>
             <a href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
@@ -282,7 +286,7 @@ fpr("click");
             <a href="/software-adoption-virtual-assistant">Software Adoption</a>
             <a href="/executive-virtual-assistant">Executive Assistants</a>
             <a href="/bilingual-virtual-assistant">Bilingual Assistants</a>
-            <h4 style="margin-top:16px;">Buying or Selling a Business</h4>
+            <h4 role="presentation" style="margin-top:16px;">Buying or Selling a Business</h4>
             <a href="/just-bought-a-business">Just Bought a Business</a>
             <a href="/selling-your-business">Selling Your Business</a>
             <a href="/business-brokers">Business Brokers</a>
@@ -387,6 +391,7 @@ fpr("click");
   });
   </script>
 </header>
+<main id="main" tabindex="-1">
 
 <!-- PAGE HERO -->
 <section class="page-hero">
@@ -546,11 +551,12 @@ fpr("click");
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h4>Industries</h4>
+        <h4 role="presentation">Industries</h4>
         <a href="/real-estate-virtual-assistant">Real Estate</a>
         <a href="/luxury-real-estate-virtual-assistant">Luxury Real Estate</a>
         <a href="/commercial-real-estate-virtual-assistant">Commercial Real Estate</a>
@@ -567,7 +573,7 @@ fpr("click");
         <a href="/site-map#industries">All industries &rarr;</a>
       </div>
       <div>
-        <h4>Buying or Selling a Business</h4>
+        <h4 role="presentation">Buying or Selling a Business</h4>
         <a href="/just-bought-a-business">Just Bought a Business</a>
         <a href="/selling-your-business">Selling Your Business</a>
         <a href="/business-brokers">Business Brokers</a>
@@ -575,7 +581,7 @@ fpr("click");
         <a href="/exit-planning-advisors">Exit Planning Advisors</a>
       </div>
       <div>
-        <h4>Resources</h4>
+        <h4 role="presentation">Resources</h4>
         <a href="/insights">Insights</a>
         <a href="/how-to-hire-a-virtual-assistant">How to Hire a VA</a>
         <a href="/delegation-guide">Delegation Guide</a>
@@ -585,7 +591,7 @@ fpr("click");
         <a href="/site-map">Site Map</a>
       </div>
       <div>
-        <h4>Company</h4>
+        <h4 role="presentation">Company</h4>
         <a href="/about">About</a>
         <a href="/how-it-works">How It Works</a>
         <a href="/pricing">Pricing</a>
