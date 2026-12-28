@@ -78,7 +78,7 @@
     "url": "https://vra.global/set-up-your-farm",
     "availability": "https://schema.org/InStock"
   },
-  "dateModified": "2026-12-24"
+  "dateModified": "2026-12-28"
 }
 </script>
 <script type="application/ld+json">
@@ -275,6 +275,8 @@ html{scroll-padding-top:148px;}
   .farm-body p{color:var(--gray);font-size:16px;line-height:1.65;margin-bottom:14px;}
   .farm-body .src{font-size:13px;}
   .page-hero .btn{margin-top:22px;}
+  .page-hero p.hero-ask{font-size:14.5px;margin-top:14px;}
+  .page-hero p.hero-ask a{color:var(--blue);font-weight:700;}
   .farm-faq{max-width:760px;margin:0 auto;}
   .farm-faq details{border-bottom:1px solid var(--border);padding:16px 0;}
   .farm-faq summary{font-weight:700;cursor:pointer;color:var(--black);}
@@ -485,7 +487,8 @@ fpr("click");
     <div class="kicker">Short-Term Project &bull; No Ongoing Commitment</div>
     <h1>Start the New Year With a Real Estate Farm Built and Ready for Marketing</h1>
     <p>Get your target farm organized, your first outreach launched and a playbook to keep it moving, for a flat $400, as a standalone project with no ongoing commitment.</p>
-    <a href="#farm-form" class="btn btn-primary">Claim My $400 Farm Setup</a>
+    <a href="https://virtual-realty-assistants-llc.myhelcim.com/hosted/?token=d727439449aeeeda843818&amp;amount=400.00&amp;amountHash=9c2fc73bdcb5b0ce9e2273bb82708f032f69df9093fae520cdc15c0e02df3bfa" class="btn btn-primary" id="buy-btn" onclick="try{window.vraTrack&&window.vraTrack('begin_checkout',{item:'set-up-your-farm'})}catch(e){}">Get Started</a>
+    <p class="hero-ask">Want more information first? <a href="#farm-form">Send us your questions</a>.</p>
   </div>
 </section>
 
@@ -569,8 +572,8 @@ fpr("click");
 <section id="farm-form">
   <div class="wrap">
     <div class="next-head">
-      <div class="kicker">Get Started</div>
-      <h2>Claim Your $400 Farm Setup</h2>
+      <div class="kicker">Questions</div>
+      <h2>Questions Before You Start?</h2>
     </div>
     <div class="farm-form-wrap">
       <form class="contact-form" id="farm-form-el" name="farm" method="POST" action="https://formspree.io/f/mrpeaogz">
@@ -596,11 +599,11 @@ fpr("click");
             <option selected>Not sure yet</option>
           </select>
         </div>
-        <button type="submit" class="btn btn-primary" id="farm-submit-btn">Claim My $400 Farm Setup</button>
+        <button type="submit" class="btn btn-primary" id="farm-submit-btn">Send My Questions</button>
       </form>
       <div id="farm-success" role="status" style="display:none;max-width:760px;background:var(--white);border:1px solid var(--border);border-radius:18px;padding:44px;text-align:center;">
         <div style="width:56px;height:56px;border-radius:50%;background:var(--light-blue);color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;margin:0 auto 18px;">&#10003;</div>
-        <h2 style="margin-bottom:10px;">Thanks, Your Farm Setup Request Is In</h2>
+        <h2 style="margin-bottom:10px;">Thanks, Your Questions Are In</h2>
         <p style="color:var(--gray);">Someone from our team will get back to you within one business day with the details to start your farm.</p>
       </div>
     </div>
@@ -815,7 +818,7 @@ document.getElementById('farm-form-el').addEventListener('submit', function(e){
   })
   .catch(function(){
     btn.disabled = false;
-    btn.textContent = 'Claim My $400 Farm Setup';
+    btn.textContent = 'Send My Questions';
     alert('Something went wrong sending your request. Please try again, or email us directly at contact@vrealtyassistants.com.');
   });
 });
