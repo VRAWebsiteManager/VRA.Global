@@ -297,6 +297,8 @@ html{scroll-padding-top:148px;}
 
   /* SERVICES */
   .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .service-grid.two{grid-template-columns:repeat(2,1fr);max-width:860px;margin:0 auto;}
+  @media(max-width:1060px){.service-grid.two{grid-template-columns:1fr;}}
   .service-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:24px 26px;}
   .service-card h3{font-size:17px;margin-bottom:12px;}
   .service-card ul{list-style:none;display:flex;flex-direction:column;gap:7px;}
@@ -708,6 +710,27 @@ fpr("click");
         </ul>
       </div>
     </div>
+    <div class="section-head" style="margin-top:48px;">
+      <h2>Listing Coordinator Work, Too</h2>
+      <p>The same assistant can coordinate the listing side before a contract exists. One person carries the file from listing prep to close.</p>
+    </div>
+    <div class="service-grid two">
+      <div class="service-card">
+        <h3>Before the Listing Goes Live</h3>
+        <ul>
+          <li>Pre-listing document prep and coordination</li>
+          <li>Listing marketing prepared for your approval</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>While It Is on the Market</h3>
+        <ul>
+          <li>MLS listing updates and photo and document uploads</li>
+          <li>Open house preparation, promotion and scheduling</li>
+          <li>Seller updates by call and email through the listing</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -915,7 +938,7 @@ fpr("click");
   "url": "https://vra.global/transaction-coordinator-virtual-assistant",
   "name": "Virtual Transaction Coordinator | Agents & Teams | VRA",
   "datePublished": "2026-11-19",
-  "dateModified": "2026-12-28",
+  "dateModified": "2026-12-30",
   "author": {
     "@type": "Person",
     "@id": "https://vra.global/#michael-bossart",

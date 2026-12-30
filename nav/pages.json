@@ -55,6 +55,10 @@
         "path": "/title-file-setup-virtual-assistant"
       },
       {
+        "title": "Virtual Receptionist",
+        "path": "/virtual-receptionist"
+      },
+      {
         "title": "Insurance Agencies",
         "path": "/insurance-agency-virtual-assistant"
       },
