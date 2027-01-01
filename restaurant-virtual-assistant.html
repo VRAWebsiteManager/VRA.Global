@@ -441,6 +441,41 @@ html{scroll-padding-top:148px;}
     .cmp tbody th{width:auto;padding-bottom:4px;}
     .cmp tbody td{padding-top:0;padding-bottom:10px;}
     .cmp tbody td:before{content:attr(data-label) ": ";font-weight:700;color:var(--dark-blue);}}
+
+  /* PROOF BAND (Jan 2027) */
+  .proof-facts{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;max-width:820px;}
+  .proof-facts li{font-size:14px;font-weight:600;color:var(--darker-blue);}
+  .proof-facts li:before{content:"\2713";color:var(--blue);margin-right:7px;}
+  .proof-grid{display:grid;grid-template-columns:230px 1fr;gap:40px;align-items:center;max-width:920px;margin:0 auto;}
+  .proof-grid.solo{grid-template-columns:1fr;justify-items:center;}
+  .proof-band .va-spotlight{width:202px;margin:0 auto;text-align:center;}
+  .proof-band .va-stage{transition:opacity .18s ease;}
+  .proof-band .va-stage.fading{opacity:0;}
+  .proof-band .va-pic{width:190px;height:190px;border-radius:50%;margin:0 auto 12px;overflow:hidden;background:var(--light-blue);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;color:var(--darker-blue);}
+  .proof-band .va-pic img{width:100%;height:100%;object-fit:cover;display:block;}
+  .proof-band .va-nm{font-size:14px;font-weight:700;color:var(--darker-blue);}
+  .proof-band .va-badge{display:block;margin-top:3px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);}
+  .proof-band .va-badge.empty{display:none;}
+  .va-caption{font-size:13px;color:var(--gray);margin-top:8px;}
+  .proof-video{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:center;margin-bottom:22px;}
+  .proof-thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 6px 20px rgba(1,1,16,.14);}
+  .proof-thumb img{width:100%;height:100%;object-fit:cover;opacity:.88;display:block;}
+  .proof-thumb span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+  .proof-thumb span:before{content:"";width:48px;height:48px;border-radius:50%;background:rgba(1,1,16,.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat;}
+  .proof-q{margin:0 0 6px;font-size:17px;line-height:1.5;color:var(--darker-blue);font-style:italic;}
+  .proof-who{font-size:13.5px;color:var(--gray);}
+  .proof-who a{font-weight:700;color:var(--blue);white-space:nowrap;}
+  .proof-reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  .proof-reviews.one{grid-template-columns:1fr;}
+  .proof-review{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:18px 20px;}
+  .proof-review .proof-q{font-size:15.5px;}
+  .proof-credit{text-align:center;font-size:14.5px;color:var(--gray);margin:26px auto 0;max-width:760px;}
+  .call-steps{list-style:none;counter-reset:cs;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;padding:0;margin:30px auto 0;max-width:860px;}
+  .call-steps-head{text-align:center;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin:30px 0 0;}
+  .call-steps li{counter-increment:cs;font-size:15px;font-weight:600;color:var(--darker-blue);}
+  .call-steps li:before{content:counter(cs);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-size:13px;margin-right:8px;}
+  .call-steps-head + .call-steps{margin-top:12px;}
+  @media(max-width:820px){.proof-grid,.proof-video{grid-template-columns:1fr;}.proof-reviews{grid-template-columns:1fr;}.proof-video{max-width:420px;margin-left:auto;margin-right:auto;}}
 </style>
 <script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
 fpr("init", {cid:"2v5xkwzt"});
@@ -655,6 +690,11 @@ fpr("click");
       <q>I don't know how I made it this long without even having a VA.</q>
       <span class="by">Rayan Saleh, Owner &middot; The Butcher&rsquo;s Grille</span>
     </div>
+    <ul class="proof-facts">
+      <li>Only 0.89% of applicants make it through our screening and training</li>
+      <li>90% proficiency in your systems within 5 business days</li>
+      <li>Swap your assistant at any point, at no extra cost</li>
+    </ul>
 
   </div>
 </section>
@@ -1010,6 +1050,34 @@ fpr("click");
   </div>
 </section>
 
+<!-- PROOF BAND -->
+<section class="proof-band alt-bg">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Before You Book</div>
+      <h2>See Who Covers the Back Office</h2>
+    </div>
+    <div class="proof-grid solo">
+      <div>
+        <div class="va-spotlight" id="vaSpotlight" hidden aria-label="Assistants available to interview">
+          <div class="va-stage">
+            <div class="va-pic"></div>
+            <div class="va-nm"></div>
+            <span class="va-badge empty"></span>
+          </div>
+          <p class="va-caption">Trained assistants you can interview</p>
+        </div>
+      </div>
+    </div>
+    <p class="call-steps-head">What Happens on the Call</p>
+    <ol class="call-steps">
+      <li>Tell us where your week goes</li>
+      <li>See which work an assistant can take</li>
+      <li>Leave with a plan</li>
+    </ol>
+  </div>
+</section>
+
 <!-- CTA BANNER -->
 <section>
   <div class="wrap">
@@ -1035,7 +1103,7 @@ fpr("click");
   "url": "https://vra.global/restaurant-virtual-assistant",
   "name": "Restaurant Virtual Assistant for Owners & Groups | VRA",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-12-30",
+  "dateModified": "2027-01-01",
   "author": {
     "@type": "Person",
     "@id": "https://vra.global/#michael-bossart",
@@ -1201,5 +1269,6 @@ fpr("click");
   <script src="/js/attribution.js" defer></script>
   <script src="/js/analytics-events.js" defer></script>
   <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1962ebe458e14bbf999d2b9759090384"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/js/va-carousel.js" defer></script>
 </body>
 </html>
